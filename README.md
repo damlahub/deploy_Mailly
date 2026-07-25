@@ -1,3 +1,7 @@
+# Important Note:
+
+Currently, this system only works with Gmail accounts.
+
 # App Password Requirement:
 
 For security reasons, you must use an App Password instead of your personal email password:
